@@ -1,0 +1,12 @@
+# Librerías para extraer texto de PDFs
+# Instala con: pip install -r requirements_pdf.txt
+
+# Opción 1: PyPDF2 (más simple, básico)
+PyPDF2>=3.0.0
+
+# Opción 2: pdfplumber (recomendado, mejor para preservar formato y tablas)
+pdfplumber>=0.10.0
+
+
+
+
